@@ -101,6 +101,7 @@ binaries=(
   yq
   max-sixty/worktrunk/wt
   cloudflare-wrangler
+  zoxide
 )
 
 echo "Installing binaries..."
@@ -110,7 +111,6 @@ apps=(
   1password
   alacritty
   antinote
-  arc
   bartender
   bettertouchtool
   boarders
@@ -136,6 +136,7 @@ apps=(
   google-chrome
   google-cloud-sdk
   ghostty
+  herdr-app
   karabiner-elements
   keyboard-cleaner
   kiro
@@ -150,6 +151,7 @@ apps=(
   orbstack
   postman
   raycast
+  rex-app
   sketchybar
   sf-symbols
   spotify
