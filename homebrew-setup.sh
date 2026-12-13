@@ -84,6 +84,7 @@ binaries=(
   neovim
   nkf
   node
+  kadoppe/tap/pefleet
   postgresql
   ripgrep
   skaffold
